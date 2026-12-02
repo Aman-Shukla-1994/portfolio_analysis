@@ -15,6 +15,7 @@ on:
           - edelweissIPO
           - etfs
           - healthcare
+          - highbeta50
           - holdings
           - ind_digital
           - ipo
@@ -26,14 +27,17 @@ on:
           - msfinance
           - mshealthcare
           - nifty100liquid15
+          - nifty500healthcare
           - niftygrowthsec15
           - pharma
+          - privbank
           - psubank
           - rail
           - services
           - shariah50
           - smlcap
           - smlcap50
+          - smlcap100
           - tata_25_cap
           - top15
       send_email:
